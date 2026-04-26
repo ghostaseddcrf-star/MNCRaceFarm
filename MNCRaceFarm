@@ -342,8 +342,7 @@ local GRANDPRIX_WAYPOINTS = {
     Vector3.new(-3570.91, 3.03, 4933.32),
     Vector3.new(-3275.31, 3.03, 5226.13),
     Vector3.new(-3069.07, 3.03, 5432.36),
-    Vector3.new(-2870.60, 3.03, 5634.74),
-    Vector3.new(-2669.24, 2.98, 5837.38),
+
 }
 
 -- Utilities

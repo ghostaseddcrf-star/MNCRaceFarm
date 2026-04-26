@@ -10,7 +10,7 @@ local statusLabel = nil
 local activeRace = nil
 
 local HIGHWAY_CYCLE = 90
-local GRANDPRIX_CYCLE = 160
+local GRANDPRIX_CYCLE = 165
 
 local HIGHWAY_QUEUE = Vector3.new(3262.05, -15.73, 1016.68)
 local GRANDPRIX_QUEUE = Vector3.new(-3306.13, 2.99, 5396.80)
